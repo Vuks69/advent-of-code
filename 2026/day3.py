@@ -1,5 +1,5 @@
 #!/usr/bin/python
-with open("inputs/3.txt") as f:
+with open("2026/inputs/3.txt") as f:
     puzzle_input = f.read().splitlines()
 
 
